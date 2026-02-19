@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Devon Dunham a CS student @ Florida State University from Clearwater, Fl.<br>I'm mainly interested Data Science, AI, & Mathematics.<br>Outside of school I'm into video games, sports, and chess.
+I'm Devon Dunham a CS student @ Florida State University from Clearwater, Fl.<br>I'm mainly interested Data Science, AI, & Mathematics.<br>Check out my pinned repo's!
 
 
 ## 🌐 Socials:
